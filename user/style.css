@@ -1,0 +1,575 @@
+/* ===== Reset Dasar ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== Body & Teks ===== */
+body {
+  background: linear-gradient(120deg, #fdf6f0, #fffdf5);
+  color: #333;
+  padding: 30px;
+}
+
+h1 {
+  font-family: "Pacifico", cursive;
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 10px;
+  color: #6f4e37;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.9rem;
+  color: #50382b;
+  font-weight: 600;
+}
+
+p {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.05rem;
+  color: #555;
+}
+
+/* ===== Badge Kategori ===== */
+.menu-card .badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #6f4e37;
+  color: #fff;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  border-radius: 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* ===== Kategori Filter ===== */
+.kategori-filter {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.kategori-filter a {
+  padding: 8px 20px;
+  font-weight: 600;
+  color: #6f4e37;
+  text-decoration: none;
+  border-radius: 50px;
+  border: 2px solid #6f4e37;
+  transition: 0.4s;
+}
+
+.kategori-filter a.active,
+.kategori-filter a:hover {
+  background: #6f4e37;
+  color: #fff;
+}
+
+/* ===== Menu Container & Card ===== */
+/* ===== Menu Container & Card ===== */
+.menu-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, auto));
+  gap: 20px; /* jarak antar kartu */
+  padding: 0 5px;
+  justify-content: center; /* baris terakhir selalu di tengah */
+}
+
+.menu-card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+  width: 100%;
+  max-width: 220px; /* maksimal lebar kartu */
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.menu-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+.menu-card img {
+  width: 100%;
+  height: auto; /* biar proporsional */
+  aspect-ratio: 4/3; /* tetap simetris */
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+.menu-card h3 {
+  margin: 10px 0 3px;
+  font-size: 1.2rem;
+  color: #50382b;
+  font-weight: 700;
+}
+
+.menu-card p {
+  margin: 3px 10px;
+  font-size: 0.9rem;
+  color: #666;
+  height: 40px;
+  overflow: hidden;
+}
+
+.menu-card strong {
+  display: block;
+  margin: 8px 0 10px;
+  font-size: 1.05rem;
+  color: #6f4e37;
+  font-weight: 600;
+}
+
+.menu-card button {
+  width: auto; /* biar mengikuti panjang teks */
+  min-width: 120px; /* lebar minimum */
+  max-width: 180px; /* lebar maksimal */
+  background: #6f4e37;
+  color: #fff;
+  border: none;
+  padding: 8px 12px; /* sesuaikan padding horizontal */
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 10px;
+  transition: 0.3s;
+  white-space: nowrap; /* supaya teks tidak wrap */
+  display: inline-block;
+}
+
+.menu-card button:hover {
+  background: #50382b;
+  transform: translateY(-2px);
+}
+
+/* ===== Keranjang ===== */
+.cart-container {
+  width: 90%;
+  max-width: 800px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.cart-link {
+  display: block;
+  width: 200px;
+  margin: 20px auto 0;
+  padding: 10px;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 50px;
+  background-color: #6f4e37;
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+/* ===== Tombol Checkout Link ===== */
+.cart-actions .checkout-btn {
+  display: inline-block;
+  padding: 12px 20px;
+  background-color: #27ae60;
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 50px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.cart-actions .checkout-btn:hover {
+  background-color: #1e8449;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+.cart-actions .checkout-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.cart-link:hover {
+  background-color: #50382b;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.cart-table th,
+.cart-table td {
+  padding: 10px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+.cart-table th {
+  background: #6f4e37;
+  color: #fff;
+}
+
+.remove-btn {
+  background: #c0392b;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 0.8rem;
+  transition: 0.3s;
+}
+
+.remove-btn:hover {
+  background: #912d24;
+}
+
+/* ===== Tombol Jumlah ===== */
+.qty-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.qty-btn {
+  padding: 3px 6px;
+  font-size: 0.85rem;
+  border-radius: 5px;
+  background-color: #6f4e37;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.qty-btn:hover {
+  background-color: #50382b;
+}
+
+/* ===== Total & Action ===== */
+.total-container {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.total {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #50382b;
+}
+
+.cart-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.cart-actions a {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.clear-btn {
+  background: #e74c3c;
+  color: #fff;
+}
+
+.clear-btn:hover {
+  background: #c0392b;
+}
+/* ===== Base Button ===== */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Primary Button ===== */
+.btn-primary {
+  background-color: #27ae60;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #1e8449;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+.btn-primary:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Secondary Button ===== */
+.btn-secondary {
+  background-color: #6f4e37;
+  color: #fff;
+}
+
+.btn-secondary:hover {
+  background-color: #50382b;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Danger Button ===== */
+.btn-danger {
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+.btn-danger:hover {
+  background-color: #c0392b;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Tombol Checkout ===== */
+.checkout-form .checkout-btn {
+  width: 100%; /* full-width form */
+  padding: 12px 0; /* tinggi tombol */
+  background-color: #27ae60; /* hijau segar */
+  color: #fff; /* teks putih */
+  font-size: 1rem; /* ukuran font */
+  font-weight: 600; /* tebal */
+  border: none; /* hilangkan border default */
+  border-radius: 50px; /* rounded pill */
+  cursor: pointer; /* pointer saat hover */
+  transition: all 0.3s ease; /* animasi smooth */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); /* shadow halus */
+}
+
+.checkout-form .checkout-btn:hover {
+  background-color: #1e8449; /* hijau lebih gelap */
+  transform: translateY(-2px); /* efek terangkat */
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.2); /* shadow lebih tegas */
+}
+
+.checkout-form .checkout-btn:active {
+  transform: translateY(0); /* tombol balik saat ditekan */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Checkout Form ===== */
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  max-width: 400px;
+  margin: 20px auto;
+  gap: 15px;
+}
+
+.checkout-form label {
+  font-weight: 600;
+}
+
+.checkout-form input {
+  padding: 8px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.checkout-form button.checkout-btn {
+  cursor: pointer;
+}
+
+/* ===== Responsive ===== */
+
+/* Desktop & Tablet */
+@media (max-width: 1024px) {
+  .menu-container {
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 16px;
+  }
+
+  .menu-card {
+    max-width: 200px;
+  }
+
+  .menu-card img {
+    height: 140px;
+  }
+
+  .menu-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .menu-card p {
+    height: 36px;
+    font-size: 0.85rem;
+  }
+
+  .menu-card strong {
+    font-size: 1rem;
+  }
+
+  .menu-card button {
+    padding: 6px 16px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .menu-container {
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+  }
+
+  .menu-card {
+    max-width: 180px;
+  }
+
+  .menu-card img {
+    height: 130px;
+  }
+
+  .menu-card h3 {
+    font-size: 1rem;
+  }
+
+  .menu-card p {
+    height: 32px;
+    font-size: 0.8rem;
+  }
+
+  .menu-card strong {
+    font-size: 0.95rem;
+  }
+
+  .menu-card button {
+    padding: 5px 14px;
+    font-size: 0.85rem;
+  }
+  .cart-table th,
+  .cart-table td {
+    padding: 4px;
+    font-size: 0.9rem;
+  }
+
+  .cart-link,
+  .cart-actions a {
+    width: 45%;
+    margin: 5px auto;
+    padding: 10px;
+  }
+
+  .checkout-form {
+    width: 95%;
+    padding: 15px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .menu-container {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 0 10px;
+  }
+
+  .menu-card {
+    max-width: 100%;
+  }
+
+  .menu-card img {
+    width: 100%;
+    height: auto;
+    max-height: 180px;
+  }
+
+  .menu-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .menu-card p {
+    height: auto;
+    font-size: 0.85rem;
+  }
+
+  .menu-card strong {
+    font-size: 1rem;
+  }
+
+  .menu-card button {
+    width: 100%;
+    padding: 8px 0;
+    font-size: 0.95rem;
+  }
+  .cart-container {
+    width: 100%;
+    margin: 0 0 30px;
+    padding: 0 5px;
+  }
+
+  .cart-table {
+    width: 100%;
+    text-align: left;
+    font-size: 0.85rem;
+  }
+
+  .cart-table th,
+  .cart-table td {
+    padding: 3px;
+    font-size: 0.85rem;
+  }
+
+  .cart-link,
+  .cart-actions a {
+    width: 100%;
+    margin: 5px 0;
+    padding: 10px;
+  }
+
+  .qty-btn {
+    padding: 4px 6px;
+    font-size: 0.8rem;
+  }
+
+  .checkout-form {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .checkout-form input,
+  .checkout-form button.checkout-btn {
+    font-size: 0.95rem;
+  }
+
+  .cart-table td.qty-cell {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 5px;
+    height: 40px;
+  }
+}

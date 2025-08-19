@@ -1,0 +1,579 @@
+/* ============================= */
+/*       RESET & GLOBAL STYLE    */
+/* ============================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  background: #faf8f5; /* putih gading */
+}
+
+/* ============================= */
+/*            LOGIN              */
+/* ============================= */
+body.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #faf8f5, #f5e6ca);
+}
+
+.cafe-name {
+  font-family: "Pacifico", cursive;
+  font-size: 48px;
+  color: #6f4e37;
+  text-align: center;
+  margin-bottom: 10px;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+form.login-form {
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(111, 78, 55, 0.25);
+  width: 340px;
+  transition: transform 0.3s ease;
+}
+
+form.login-form:hover {
+  transform: translateY(-4px);
+}
+
+form.login-form input[type="email"],
+form.login-form input[type="password"] {
+  width: 100%;
+  padding: 12px 14px;
+  margin: 10px 0;
+  border: 1px solid #c19a6b;
+  border-radius: 10px;
+  outline: none;
+  background: #faf8f5;
+  transition: all 0.3s;
+}
+
+form.login-form input:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 8px rgba(76, 175, 80, 0.4);
+  background: #fff;
+}
+
+form.login-form button {
+  width: 100%;
+  padding: 12px;
+  background: #6f4e37;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 12px;
+}
+
+form.login-form button:hover {
+  background: #4caf50;
+  transform: scale(1.03);
+  box-shadow: 0 4px 12px rgba(76, 175, 80, 0.4);
+}
+
+form.login-form p.error {
+  margin-bottom: 15px;
+  color: red;
+  font-size: 14px;
+}
+
+/* ============================= */
+/*        DASHBOARD FULL-WINDOW  */
+/* ============================= */
+.dashboard-wrapper {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  gap: 20px;
+  padding: 20px;
+  align-items: stretch;
+}
+
+/* Sidebar */
+.sidebar {
+  flex: 0 0 220px;
+  background: #f5e6ca;
+  padding: 25px 15px;
+  border-radius: 12px;
+  box-shadow: 2px 0 8px rgba(111, 78, 55, 0.15);
+  height: 100%;
+}
+
+.sidebar h2 {
+  font-family: "Pacifico", cursive;
+  font-size: 32px;
+  color: #6f4e37;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar ul li {
+  margin: 15px 0;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: #6f4e37;
+  font-weight: 600;
+  padding: 8px 12px;
+  display: block;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.sidebar ul li a:hover {
+  background: #6f4e37;
+  color: #f5e6ca;
+}
+
+/* Main content */
+.main-content {
+  flex: 1;
+  padding: 20px;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.main-content header h1 {
+  font-size: 28px;
+  color: #6f4e37;
+  margin-bottom: 25px;
+}
+
+/* Cards layout */
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  flex: 1 1 200px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(111, 78, 55, 0.1);
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  color: #6f4e37;
+  margin-bottom: 12px;
+}
+
+.card p {
+  font-size: 24px;
+  color: #4caf50;
+  font-weight: bold;
+}
+
+/* Menu table */
+.menu-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.menu-table th,
+.menu-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.menu-table th {
+  background: #f5e6ca;
+  color: #6f4e37;
+}
+
+.menu-table td img {
+  width: 80px;
+  border-radius: 6px;
+}
+
+/* Form tambah/edit menu */
+.main-content form input[type="text"],
+.main-content form input[type="number"],
+.main-content form textarea,
+.main-content form input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
+
+.main-content form button {
+  margin-top: 8px;
+}
+
+/* Tombol */
+.add-btn,
+.edit-btn,
+.delete-btn {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  margin: 3px;
+  transition: 0.3s;
+}
+
+.add-btn {
+  background: #4caf50;
+  color: #fff;
+}
+
+.add-btn:hover {
+  background: #45a049;
+}
+
+.edit-btn {
+  background: #ffc107;
+  color: #fff;
+}
+
+.edit-btn:hover {
+  background: #e0a800;
+}
+
+.delete-btn {
+  background: #f44336;
+  color: #fff;
+}
+
+.delete-btn:hover {
+  background: #d32f2f;
+}
+.back-btn {
+  display: inline-block;
+  padding: 8px 12px;
+  margin-bottom: 15px;
+  background: #6f4e37;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #4caf50;
+}
+/* ======= TABEL PESANAN ======= */
+.menu-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.menu-table thead {
+  background: #3c8dbc;
+  color: #fff;
+  text-align: left;
+}
+
+.menu-table th,
+.menu-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.menu-table tr:hover {
+  background: #f5faff;
+}
+.order-info {
+  background: #fff;
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.order-info p {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #333;
+}
+
+.order-info b {
+  color: #444;
+}
+
+/* ======= BUTTON ======= */
+.add-btn,
+.edit-btn,
+.delete-btn,
+.detail-btn {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.add-btn {
+  background: #28a745;
+  color: white;
+}
+
+.add-btn:hover {
+  background: #218838;
+}
+
+.edit-btn {
+  background: #ffc107;
+  color: black;
+}
+
+.edit-btn:hover {
+  background: #e0a800;
+}
+
+.delete-btn {
+  background: #dc3545;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #c82333;
+}
+
+.detail-btn {
+  background: #17a2b8;
+  color: white;
+}
+
+.detail-btn:hover {
+  background: #117a8b;
+}
+
+/* ======= FORM UPDATE PESANAN ======= */
+.update-form {
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.update-form label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.update-form input,
+.update-form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.update-form button {
+  background: #007bff;
+  border: none;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.update-form button:hover {
+  background: #0056b3;
+}
+
+/* ===== FORM EDIT MENU ===== */
+.edit-form {
+  max-width: 500px;
+  margin: 20px auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.edit-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 20px;
+  color: #333;
+}
+
+.edit-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #444;
+}
+
+.edit-form input[type="text"],
+.edit-form input[type="number"],
+.edit-form textarea,
+.edit-form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+.edit-form input:focus,
+.edit-form textarea:focus,
+.edit-form select:focus {
+  border-color: #f5a623;
+  outline: none;
+}
+
+.edit-form button {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: #f5a623;
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.edit-form button:hover {
+  background: #d48806;
+}
+/* Container form */
+.form-container {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  max-width: 450px;
+  margin: 20px auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Info Pesanan */
+.form-container p {
+  margin: 0;
+  font-size: 15px;
+  color: #444;
+}
+
+.form-container strong {
+  color: #222;
+}
+
+/* Label */
+.form-container label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  display: block;
+  color: #333;
+}
+
+/* Select */
+.form-container select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.form-container select:focus {
+  border-color: #3498db;
+}
+
+/* Tombol Update */
+.form-container .edit-btn {
+  background: #3498db;
+  color: #fff;
+  font-weight: bold;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.form-container .edit-btn:hover {
+  background: #2980b9;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .form-container {
+    width: 90%;
+    padding: 20px;
+  }
+}
+
+/* ============================= */
+/*        RESPONSIVE             */
+/* ============================= */
+@media (max-width: 768px) {
+  .dashboard-wrapper {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .sidebar,
+  .main-content {
+    width: 100%;
+  }
+
+  .menu-table th,
+  .menu-table td {
+    font-size: 14px;
+    padding: 8px;
+  }
+
+  .main-content header h1 {
+    font-size: 22px;
+  }
+
+  .card {
+    flex: 1 1 100%;
+  }
+}
